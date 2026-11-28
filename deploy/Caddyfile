@@ -25,3 +25,8 @@
 		file_server
 	}
 }
+
+# Адвент-календар (окремий compose-проєкт advent, мережа deploy_default)
+advent2026.oksanka-is-my.love {
+	reverse_proxy advent-web:80
+}
